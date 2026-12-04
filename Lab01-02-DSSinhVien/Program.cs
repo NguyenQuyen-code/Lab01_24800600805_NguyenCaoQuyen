@@ -13,6 +13,7 @@ while (tieptuc)
     Console.WriteLine("4. Lọc theo khoa");
     Console.WriteLine("5. Sắp xếp theo điểm trung bình (giảm dần)");
     Console.WriteLine("6. Thống kê theo khoa");
+    Console.WriteLine("0. Thoát chương trình");
     Console.WriteLine("Chọn chức năng: ");
     string? luachon = Console.ReadLine();
     switch (luachon)

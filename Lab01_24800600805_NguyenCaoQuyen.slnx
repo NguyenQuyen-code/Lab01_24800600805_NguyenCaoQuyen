@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="Bai1-CTDoanSo/Lab01-01-CTDoanSo.csproj" />
   <Project Path="Lab01-02-DSSinhVien/Lab01-02-DSSinhVien.csproj" />
+  <Project Path="Lab01-03/Lab01-03.csproj" Id="af6c6d6a-e22c-4a14-b64a-9ff89d49c950" />
   <Project Path="Lab01_24800600805_NguyenCaoQuyen/Lab01_24800600805_NguyenCaoQuyen.csproj" />
 </Solution>
